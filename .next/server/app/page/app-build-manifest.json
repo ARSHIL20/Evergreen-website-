@@ -1,0 +1,21 @@
+{
+  "pages": {
+    "/page": [
+      "static/chunks/[root-of-the-server]__8e3baed2._.css",
+      "static/chunks/75916_next_dist_dcaf2564._.js",
+      "static/chunks/Documents_trae_projects_Evergreen_app_layout_tsx_c2a52612._.js",
+      "static/chunks/75916_next_dist_client_components_builtin_global-error_395e66fb.js",
+      "static/chunks/Documents_trae_projects_Evergreen_4f52f4c3._.js",
+      "static/chunks/Documents_trae_projects_Evergreen_app_page_tsx_395e66fb._.js",
+      "static/chunks/[turbopack]_browser_dev_hmr-client_hmr-client_ts_f7e46a71._.js",
+      "static/chunks/75916_next_dist_compiled_react-dom_ed3e7d98._.js",
+      "static/chunks/75916_next_dist_compiled_next-devtools_index_865105bd.js",
+      "static/chunks/75916_next_dist_compiled_51805bf2._.js",
+      "static/chunks/75916_next_dist_client_88af2df5._.js",
+      "static/chunks/75916_next_dist_3020c701._.js",
+      "static/chunks/75916_@swc_helpers_cjs_97010079._.js",
+      "static/chunks/Documents_trae_projects_Evergreen_a0ff3932._.js",
+      "static/chunks/turbopack-Documents_trae_projects_Evergreen_ad2a74ec._.js"
+    ]
+  }
+}
